@@ -85,10 +85,10 @@ A table is formatted as follows. The header is not optional like it is with the 
 
 ```
 <table>
-    <tr span="2"><header>table header</header></tr>
+    <tr><header>table header A</header><header>table header B</header></tr>
     <tr>
         <text>Column A</text>
-        <text>Column A</text>
+        <text>Column B</text>
     <tr>
 </table>
 ```
