@@ -1,1 +1,1 @@
-Welcome to the Wiki.
+This is the wiki for Ops and Tactics Open Reference. When it is finished it will go into how to use the app as a regular user and how to adapt it to your own content.
