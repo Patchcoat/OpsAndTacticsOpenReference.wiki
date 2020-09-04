@@ -36,6 +36,7 @@ would create the following table,
 | Header 1 | Header 2 |
 |----------|----------|
 | Text 1   | Text 2   |
+
 Text within tables can be aligned using the textAlign attribute. "center", "right", and "left" are valid options.
 
 \<list>    
